@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: './',
+    base: '/Focus-Timer/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
