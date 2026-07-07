@@ -1,0 +1,6 @@
+{
+  "name": "Forest Timer",
+  "description": "A minimalist focus timer and animated tree planting experience based on the Forest app concept.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
